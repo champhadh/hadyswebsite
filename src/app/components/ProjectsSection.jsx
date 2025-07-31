@@ -5,33 +5,33 @@ import ProjectTag from "./ProjectTag";
 import { motion, useInView } from "framer-motion";
 
 const projectsData = [
-  {
-    id: 1,
-    title: "Portfolio Website",
-    description: "Next.Js (React), Tailwind CSS",
-    image: "/images/projects/1.png",
-    tag: ["All", "Web"],
-    gitUrl: "/",
-    previewUrl: "/",
-  },
+  // {
+  //   id: 1,
+  //   title: "Portfolio Website",
+  //   description: "Next.Js, Tailwind CSS",
+  //   image: "/images/projects/port.png",
+  //   tag: ["All", "Web"],
+  //   gitUrl: "/",
+  //   previewUrl: "/",
+  // },
   {
     id: 2,
     title: "Pathfinder",
-    description: "Next.js (React + TypeScript), TailwindCSS",
+    description: "Next.js, TypeScript, TailwindCSS",
     image: "/images/projects/2.png",
     tag: ["All", "Web"],
     gitUrl: "/",
     previewUrl: "/",
   },
-  // {
-  //   id: 3,
-  //   title: "OTFMap - School Project",
-  //   description: "C++, Glade, EZGL, GTK, OpenStreetMap API, Git",
-  //   image: "/images/projects/3.png",
-  //   tag: ["All"],
-  //   gitUrl: "/",
-  //   previewUrl: "/",
-  // },
+  {
+    id: 3,
+    title: "Credit Card Fraud Detection",
+    description: "Python, Jupyter Notebook, Scikit-learn, Pandas",
+    image: "/images/projects/fraud.png",
+    tag: ["All"],
+    gitUrl: "/",
+    previewUrl: "/",
+  },
   // {
   //   id: 4,
   //   title: "Food Ordering Application",
