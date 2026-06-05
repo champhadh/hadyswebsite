@@ -1,126 +1,54 @@
 "use client";
-import React, { useState, useRef } from "react";
-import ProjectCard from "./ProjectCard";
-import ProjectTag from "./ProjectTag";
-import { motion, useInView } from "framer-motion";
+import React from "react";
+import Link from "next/link";
+import { projects } from "../data";
 
-const projectsData = [
-  // {
-  //   id: 1,
-  //   title: "Portfolio Website",
-  //   description: "Next.Js, Tailwind CSS",
-  //   image: "/images/projects/port.png",
-  //   tag: ["All", "Web"],
-  //   gitUrl: "/",
-  //   previewUrl: "/",
-  // },
-  {
-    id: 2,
-    title: "Pathfinder",
-    description: "Next.js, TypeScript, TailwindCSS",
-    image: "/images/projects/2.png",
-    tag: ["All", "Web"],
-    gitUrl: "/",
-    previewUrl: "/",
-  },
-  {
-    id: 3,
-    title: "Credit Card Fraud Detection",
-    description: "Python, Jupyter Notebook, Scikit-learn, Pandas",
-    image: "/images/projects/fraud.png",
-    tag: ["All"],
-    gitUrl: "/",
-    previewUrl: "/",
-  },
-  // {
-  //   id: 4,
-  //   title: "Food Ordering Application",
-  //   description: "Project 4 description",
-  //   image: "/images/projects/4.png",
-  //   tag: ["All", "Mobile"],
-  //   gitUrl: "/",
-  //   previewUrl: "/",
-  // },
-  // {
-  //   id: 5,
-  //   title: "React Firebase Template",
-  //   description: "Authentication and CRUD operations",
-  //   image: "/images/projects/5.png",
-  //   tag: ["All", "Web"],
-  //   gitUrl: "/",
-  //   previewUrl: "/",
-  // },
-  // {
-  //   id: 6,
-  //   title: "Full-stack Roadmap",
-  //   description: "Project 5 description",
-  //   image: "/images/projects/6.png",
-  //   tag: ["All", "Web"],
-  //   gitUrl: "/",
-  //   previewUrl: "/",
-  // },
-];
-
-const ProjectsSection = () => {
-  const [tag, setTag] = useState("All");
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true });
-
-  const handleTagChange = (newTag) => {
-    setTag(newTag);
-  };
-
-  const filteredProjects = projectsData.filter((project) =>
-    project.tag.includes(tag)
-  );
-
-  const cardVariants = {
-    initial: { y: 50, opacity: 0 },
-    animate: { y: 0, opacity: 1 },
-  };
-
+const ProjectLink = ({ href, label }) => {
+  if (!href) return null;
   return (
-    <section id="projects">
-      <h2 className="text-center text-4xl font-bold text-white mt-4 mb-8 md:mb-12">
-        My Projects
-      </h2>
-      <div className="text-white flex flex-row justify-center items-center gap-2 py-6">
-        <ProjectTag
-          onClick={handleTagChange}
-          name="All"
-          isSelected={tag === "All"}
-        />
-        <ProjectTag
-          onClick={handleTagChange}
-          name="My Work"
-          isSelected={tag === "Projects"}
-        />
-        <ProjectTag
-          onClick={handleTagChange}
-          name="Pen"
-          isSelected={tag === "Pentration testing"}
-        />
-      </div>
-      <ul ref={ref} className="grid md:grid-cols-3 gap-8 md:gap-12">
-        {filteredProjects.map((project, index) => (
-          <motion.li
-            key={index}
-            variants={cardVariants}
-            initial="initial"
-            animate={isInView ? "animate" : "initial"}
-            transition={{ duration: 0.3, delay: index * 0.4 }}
-          >
-            <ProjectCard
-              key={project.id}
-              title={project.title}
-              description={project.description}
-              imgUrl={project.image}
-              gitUrl={project.gitUrl}
-              previewUrl={project.previewUrl}
-            />
-          </motion.li>
+    <Link
+      href={href}
+      target={href.startsWith("http") ? "_blank" : undefined}
+      className="font-mono text-xs text-hacker-muted hover:text-white transition-colors"
+    >
+      <span className="text-white">↗</span> {label}
+    </Link>
+  );
+};
+
+const ProjectsSection = ({ heading = true }) => {
+  return (
+    <section id="projects" className="mb-20">
+      {heading && (
+        <>
+          <h1 className="text-2xl font-semibold text-white mb-4">Projects</h1>
+          <p className="text-hacker-text leading-relaxed mb-10">
+            A selection of things I&apos;ve built — from web apps to machine
+            learning. Each one taught me something new.
+          </p>
+        </>
+      )}
+
+      <div className="space-y-7">
+        {projects.map((project) => (
+          <div key={project.title}>
+            <p className="font-semibold text-white">{project.title}</p>
+            <p className="font-mono text-xs text-hacker-muted mt-0.5">
+              {project.category}
+            </p>
+            <p className="text-hacker-text text-sm mt-1.5 leading-relaxed">
+              {project.description}
+            </p>
+            <p className="font-mono text-xs text-hacker-muted mt-1.5">
+              {project.tech}
+            </p>
+            <div className="flex gap-4 mt-2">
+              <ProjectLink href={project.gitUrl} label="github" />
+              <ProjectLink href={project.previewUrl} label="deployment" />
+            </div>
+          </div>
         ))}
-      </ul>
+      </div>
     </section>
   );
 };

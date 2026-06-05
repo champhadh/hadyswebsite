@@ -1,11 +1,17 @@
-import React from 'react';
-import Blog from '../src/app/components/Blog'; // Adjust the path if needed
+import React from "react";
+import Navbar from "../src/app/components/Navbar";
+import Footer from "../src/app/components/Footer";
+import Blog from "../src/app/components/Blog";
 
 const BlogPage = () => {
   return (
-    <div>
-      <Blog />
-    </div>
+    <main className="min-h-screen bg-hacker-bg">
+      <div className="max-w-xl mx-auto px-6 py-16 sm:py-24">
+        <Navbar active="blog" />
+        <Blog />
+        <Footer />
+      </div>
+    </main>
   );
 };
 

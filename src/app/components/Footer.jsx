@@ -1,12 +1,30 @@
 import React from "react";
+import Link from "next/link";
+
+const links = [
+  { title: "github", href: "https://github.com/champhadh" },
+  { title: "linkedin", href: "https://www.linkedin.com/" },
+  { title: "email", href: "mailto:hadywehbe98@gmail.com" },
+];
 
 const Footer = () => {
   return (
-    <footer className="footer border z-10 border-t-[#33353F] border-l-transparent border-r-transparent text-white">
-      <div className="container p-12 flex justify-between">
-        <span>Hady Wehbe</span>
-        <p className="text-slate-600">All rights reserved © Hady Wehbe</p>
+    <footer className="mt-20">
+      <div className="flex flex-wrap gap-5 mb-4 font-mono text-sm">
+        {links.map((link) => (
+          <Link
+            key={link.title}
+            href={link.href}
+            target={link.href.startsWith("http") ? "_blank" : undefined}
+            className="text-hacker-muted hover:text-white transition-colors"
+          >
+            <span className="text-white">↗</span> {link.title}
+          </Link>
+        ))}
       </div>
+      <p className="font-mono text-xs text-hacker-muted">
+        © {new Date().getFullYear()} Hady Wehbe
+      </p>
     </footer>
   );
 };
