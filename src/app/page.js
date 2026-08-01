@@ -1,14 +1,20 @@
 import HeroSection from "./components/HeroSection";
+import WhosHady from "./components/WhosHady";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-hacker-bg">
-      <div className="max-w-xl mx-auto px-6 py-16 sm:py-24">
+      <div className="max-w-5xl mx-auto px-6 py-16 sm:py-24">
         <Navbar active="home" />
-        <HeroSection />
-        <Footer />
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+          <div>
+            <HeroSection />
+            <Footer />
+          </div>
+          <WhosHady />
+        </div>
       </div>
     </main>
   );

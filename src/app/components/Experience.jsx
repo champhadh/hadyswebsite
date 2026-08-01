@@ -53,7 +53,7 @@ const Experience = () => {
         credentials I&apos;ve earned along the way.
       </p>
 
-      <h2 className="font-mono text-sm text-hacker-muted mb-4">work</h2>
+      <h2 className="font-mono text-sm text-hacker-muted mb-4">experience</h2>
       <div className="space-y-3">
         {experience.map((item) => (
           <Entry key={item.role + item.company} {...item} />

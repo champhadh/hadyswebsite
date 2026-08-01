@@ -20,6 +20,10 @@
 .DS_Store
 *.pem
 
+# original camera files (site uses converted JPEGs)
+*.HEIC
+*.heic
+
 # debug
 npm-debug.log*
 yarn-debug.log*
