@@ -54,7 +54,7 @@ const HeroSection = () => {
       <p className="text-hacker-muted text-sm font-mono">
         Software Engineer · Full-Stack · AI Automation · Ontario, Canada ·{" "}
         <Link
-          href="/images/Hady_Wehbe_Resume_Portfolio.pdf"
+          href="/images/Hady_Wehbe_Resume.pdf"
           target="_blank"
           className="text-white hover:underline"
         >
