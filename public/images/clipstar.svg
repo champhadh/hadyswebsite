@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Clipstar">
+  <defs>
+    <linearGradient id="g" x1="120" y1="900" x2="900" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF8A3D"/>
+      <stop offset="35%" stop-color="#FF4D8D"/>
+      <stop offset="70%" stop-color="#C43BFF"/>
+      <stop offset="100%" stop-color="#6B2BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="#000"/>
+  <g fill="none" stroke="url(#g)" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="80" d="M255 455 L255 620 C255 870 380 915 512 915 C644 915 769 870 769 620 L769 340 C769 165 680 115 555 115 L420 115 L420 255"/>
+    <path stroke-width="74" d="M575 295 L575 605 C575 735 500 770 415 770"/>
+    <path stroke-width="48" d="M295 120 L325 210 L420 210 L345 268 L375 358 L295 300 L215 358 L245 268 L170 210 L265 210 Z"/>
+  </g>
+</svg>

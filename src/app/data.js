@@ -13,6 +13,7 @@ export const experience = [
     role: "Frontend / Full-Stack Product Engineer",
     company: "Clipstar",
     date: "Jun. 2026 – Aug. 2026 · Canada",
+    logo: "/images/clipstar-icon.png",
     description:
       "Worked on a live Next.js and Supabase creator/brand marketplace across frontend, backend, integrations, production reliability, and internal product workflows.",
   },
