@@ -30,8 +30,8 @@ const HeroSection = () => {
       </h1>
 
       <p className="text-hacker-text leading-relaxed mb-4">
-        I&apos;m a Software and Data Developer and Computer Science graduate
-        from Wilfrid Laurier. I&apos;ve shipped a live{" "}
+        I&apos;m a software engineer focused on full-stack development, backend
+        systems,{" "}
         <button
           type="button"
           onClick={launchRobot}
@@ -39,10 +39,12 @@ const HeroSection = () => {
         >
           AI
         </button>{" "}
-        app to the App Store with real users, and I build full stack products
-        with React, Next.js, TypeScript, Python, and SQL, with a strong eye for
-        performance, usability, and security. Outside of code, I&apos;m into
-        cooking, fitness, the outdoors, fashion, and building passion projects.
+        automation, RAG workflows, and cybersecurity. Computer Science graduate
+        from Wilfrid Laurier University (June 2026), based in Ontario, Canada. I
+        build and ship products with React, Next.js, TypeScript, Python, and
+        SQL — with a strong eye for performance, usability, and security.
+        Outside of code, I&apos;m into cooking, fitness, the outdoors, fashion,
+        and building passion projects.
       </p>
 
       {robotOn && (
@@ -50,7 +52,7 @@ const HeroSection = () => {
       )}
 
       <p className="text-hacker-muted text-sm font-mono">
-        CS GRAD @ WLU | Software + Data Developer ·{" "}
+        Software Engineer · Full-Stack · AI Automation · Ontario, Canada ·{" "}
         <Link
           href="/images/Hady_Wehbe_Resume_Portfolio.pdf"
           target="_blank"

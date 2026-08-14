@@ -17,9 +17,9 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata = {
-  title: "Hady Wehbe | Full Stack Developer",
+  title: "Hady Wehbe | Software Engineer",
   description:
-    "Portfolio of Hady Wehbe — Full Stack Developer & Software Engineer. Building scalable web applications with React, Next.js, Node.js, and Python.",
+    "Portfolio of Hady Wehbe — software engineer focused on full-stack development, backend systems, AI automation, RAG workflows, and cybersecurity. CS graduate from Wilfrid Laurier University, Ontario, Canada.",
 };
 
 export default function RootLayout({ children }) {

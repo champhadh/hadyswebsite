@@ -2,20 +2,31 @@
 
 export const experience = [
   {
-    role: "Founder & Software Engineer",
-    company: "CramyAI",
-    date: "Feb. 2026 - May 2026 · Markham, ON",
-    logo: "/images/cramyai.png",
-    description:
-      "Built and launched an AI study-prep app on the App Store with Next.js, React Native, SwiftUI, Supabase, and the OpenAI API.",
-  },
-  {
-    role: "Jr. Security Analyst",
-    company: "Zartek Global Cybersecurity Network",
-    date: "May 2023 - Aug. 2023 · Toronto, ON",
+    role: "AI Solutions Architect & Technical Lead",
+    company: "ZARTEK Global Network",
+    date: "Sep. 2024 – Sep. 2025 · Toronto, ON",
     logo: "/images/company.png",
     description:
-      "Ran vulnerability assessments and SIEM monitoring, automating log parsing in Python to cut analysis time 40%.",
+      "Led architecture and prototyping of AI-assisted automation across cybersecurity, compliance, and enterprise workflows — including RAG systems, human-in-the-loop designs, and Python/API integrations.",
+  },
+  {
+    role: "Frontend / Full-Stack Product Engineer",
+    company: "Clipstar",
+    date: "Jun. 2026 – Aug. 2026 · Canada",
+    description:
+      "Worked on a live Next.js and Supabase creator/brand marketplace across frontend, backend, integrations, production reliability, and internal product workflows.",
+  },
+];
+
+// Personal product shown on the Experience page under "projects"
+export const productProjects = [
+  {
+    role: "Founder & Software Engineer",
+    company: "CramyAI",
+    date: "Feb. 2026 – May 2026",
+    logo: "/images/cramyai.png",
+    description:
+      "Built and launched an AI study-prep app with Python/PostgreSQL backends, REST APIs, auth, and web/mobile clients (Next.js, React Native, SwiftUI, Supabase).",
   },
 ];
 
@@ -23,7 +34,7 @@ export const education = [
   {
     role: "B.Sc. Computer Science",
     company: "Wilfrid Laurier University — Waterloo, ON",
-    date: "Graduated",
+    date: "Graduated June 2026",
     logo: "/images/Laurier_univ_ca_seal.png",
   },
 ];
@@ -38,6 +49,15 @@ export const certifications = [
 ];
 
 export const projects = [
+  {
+    title: "CramyAI",
+    category: "Full-Stack · AI Product",
+    description:
+      "AI study-preparation app with Python/PostgreSQL backend, REST APIs, authentication, role-based access, and web/mobile clients — launched with real users.",
+    tech: "Python · Next.js · React Native · SwiftUI · PostgreSQL · Supabase · Docker",
+    gitUrl: "",
+    previewUrl: "",
+  },
   {
     title: "Pathfinder",
     category: "Graph Algorithms",

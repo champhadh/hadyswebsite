@@ -1,7 +1,12 @@
 "use client";
 import React from "react";
 import Image from "next/image";
-import { experience, education, certifications } from "../data";
+import {
+  experience,
+  productProjects,
+  education,
+  certifications,
+} from "../data";
 
 const Entry = ({ role, company, date, description, href, logo }) => (
   <div className="flex gap-3 -mx-3 px-3 py-2 rounded-lg hover:bg-white/5 transition-colors">
@@ -49,13 +54,22 @@ const Experience = () => {
     <section className="mb-20">
       <h1 className="text-2xl font-semibold text-white mb-4">Experience</h1>
       <p className="text-hacker-text leading-relaxed mb-10">
-        A quick overview of where I&apos;ve worked, studied, and the
-        credentials I&apos;ve earned along the way.
+        A quick overview of where I&apos;ve worked, the products I&apos;ve
+        built, and the credentials I&apos;ve earned along the way.
       </p>
 
       <h2 className="font-mono text-sm text-hacker-muted mb-4">experience</h2>
       <div className="space-y-3">
         {experience.map((item) => (
+          <Entry key={item.role + item.company} {...item} />
+        ))}
+      </div>
+
+      <h2 className="font-mono text-sm text-hacker-muted mb-4 mt-10">
+        projects
+      </h2>
+      <div className="space-y-3">
+        {productProjects.map((item) => (
           <Entry key={item.role + item.company} {...item} />
         ))}
       </div>

@@ -8,8 +8,8 @@ const Blog = () => {
     <section className="mb-20">
       <h1 className="text-2xl font-semibold text-white mb-4">Blog</h1>
       <p className="text-hacker-text leading-relaxed mb-10">
-        Notes on software engineering, full stack development, and security.
-        Feedback is always welcome :)
+        Notes on software engineering, AI automation, full-stack development,
+        and security. Feedback is always welcome :)
       </p>
 
       {posts.length === 0 ? (
