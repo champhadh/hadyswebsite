@@ -2,20 +2,27 @@
 
 export const experience = [
   {
-    role: "AI Solutions Architect & Technical Lead",
-    company: "ZARTEK Global Network",
-    date: "Sep. 2024 – Sep. 2025 · Toronto, ON",
-    logo: "/images/company.png",
-    description:
-      "Led architecture and prototyping of AI-assisted automation across cybersecurity, compliance, and enterprise workflows — including RAG systems, human-in-the-loop designs, and Python/API integrations.",
-  },
-  {
     role: "Frontend / Full-Stack Product Engineer",
     company: "Clipstar",
     date: "Jun. 2026 – Aug. 2026 · Canada",
     logo: "/images/clipstar-icon.png",
     description:
       "Worked on a live Next.js and Supabase creator/brand marketplace across frontend, backend, integrations, production reliability, and internal product workflows.",
+  },
+  {
+    role: "Resident Services Representative",
+    company: "Canadian Student Living",
+    date: "Aug. 2023 to Aug. 2024; Oct. 2025 to Apr. 2026",
+    description:
+      "Supported resident services and day-to-day operations in student housing.",
+  },
+  {
+    role: "AI Solutions Architect & Technical Lead",
+    company: "ZARTEK Global Network",
+    date: "Sep. 2024 to Sep. 2025 · Toronto, ON",
+    logo: "/images/company.png",
+    description:
+      "Led architecture and prototyping of AI-assisted automation across cybersecurity, compliance, and enterprise workflows — including RAG systems, human-in-the-loop designs, and Python/API integrations.",
   },
 ];
 
