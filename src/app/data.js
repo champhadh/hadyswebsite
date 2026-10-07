@@ -17,12 +17,12 @@ export const experience = [
       "Supported resident services and day-to-day operations in student housing.",
   },
   {
-    role: "AI Solutions Architect & Technical Lead",
+    role: "Software Developer",
     company: "ZARTEK Global Network",
     date: "Sep. 2024 to Sep. 2025 · Toronto, ON",
     logo: "/images/company.png",
     description:
-      "Led architecture and prototyping of AI-assisted automation across cybersecurity, compliance, and enterprise workflows — including RAG systems, human-in-the-loop designs, and Python/API integrations.",
+      "Translated cybersecurity and compliance requirements into Python, REST API, and database designs with validation, access controls, audit logging, and human review paths for sensitive workflows.",
   },
 ];
 

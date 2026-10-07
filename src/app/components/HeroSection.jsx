@@ -14,7 +14,7 @@ const HeroSection = () => {
   };
 
   return (
-    <section id="about" className="mb-10 lg:mb-16">
+    <section id="about" className="mb-6">
       <Image
         src="/images/hero-image.jpg"
         alt="Hady Wehbe"
@@ -40,11 +40,7 @@ const HeroSection = () => {
           AI
         </button>{" "}
         automation, RAG workflows, and cybersecurity. Computer Science graduate
-        from Wilfrid Laurier University (June 2026), based in Ontario, Canada. I
-        build and ship products with React, Next.js, TypeScript, Python, and
-        SQL — with a strong eye for performance, usability, and security.
-        Outside of code, I&apos;m into cooking, fitness, the outdoors, fashion,
-        and building passion projects.
+        from Wilfrid Laurier University (June 2026), based in Ontario, Canada.
       </p>
 
       {robotOn && (
@@ -52,7 +48,7 @@ const HeroSection = () => {
       )}
 
       <p className="text-hacker-muted text-sm font-mono">
-        Software Engineer · Full-Stack · AI Automation · Ontario, Canada ·{" "}
+        Software Engineer ·{" "}
         <Link
           href="/images/Hady_Wehbe_Resume.pdf"
           target="_blank"

@@ -9,7 +9,7 @@ const links = [
 
 const Footer = () => {
   return (
-    <footer className="mt-20">
+    <footer className="mt-8">
       <div className="flex flex-wrap gap-5 mb-4 font-mono text-sm">
         {links.map((link) => (
           <Link
