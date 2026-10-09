@@ -21,6 +21,7 @@ export const experience = [
     role: "Resident Services Representative",
     company: "Canadian Student Living",
     date: "Aug. 2023 to Mar. 2024 · Waterloo, ON",
+    logo: "/images/canadian-student-living.webp",
     description:
       "Served as a primary resident contact at a 500 plus unit student housing property, handling resident requests, maintaining accurate records, coordinating with staff and vendors, and resolving or escalating operational issues.",
   },
