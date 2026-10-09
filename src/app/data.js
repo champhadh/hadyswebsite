@@ -2,39 +2,48 @@
 
 export const experience = [
   {
-    role: "Frontend / Full-Stack Product Engineer",
+    role: "Freelance Full Stack Developer",
     company: "Clipstar",
-    date: "Jun. 2026 – Aug. 2026 · Canada",
+    date: "Aug. 2026 to Aug. 2026 · Remote, Canada",
     logo: "/images/clipstar-icon.png",
     description:
-      "Worked on a live Next.js and Supabase creator/brand marketplace across frontend, backend, integrations, production reliability, and internal product workflows.",
-  },
-  {
-    role: "Resident Services Representative",
-    company: "Canadian Student Living",
-    date: "Aug. 2023 to Aug. 2024; Oct. 2025 to Apr. 2026",
-    description:
-      "Supported resident services and day-to-day operations in student housing.",
+      "Worked on a live Next.js, TypeScript, Supabase, and PostgreSQL creator marketplace across frontend, backend, authentication, integrations, production reliability, and internal product workflows. Implemented Google OAuth and creator account flows, TikTok and multi-platform verification, and production work that improved anonymous pages by up to 63 percent and authenticated dashboards by 20 percent.",
   },
   {
     role: "Software Developer",
     company: "ZARTEK Global Network",
-    date: "Sep. 2024 to Sep. 2025 · Toronto, ON",
+    date: "Sep. 2024 to Aug. 2025 · Toronto, ON",
     logo: "/images/company.png",
     description:
-      "Translated cybersecurity and compliance requirements into Python, REST API, and database designs with validation, access controls, audit logging, and human review paths for sensitive workflows.",
+      "Translated cybersecurity, compliance, and business requirements into Python services, REST APIs, database integrations, validation workflows, logging, retries, access controls, and failure handling for internal technology systems.",
+  },
+  {
+    role: "Resident Services Representative",
+    company: "Canadian Student Living",
+    date: "Aug. 2023 to Mar. 2024 · Waterloo, ON",
+    description:
+      "Served as a primary resident contact at a 500 plus unit student housing property, handling resident requests, maintaining accurate records, coordinating with staff and vendors, and resolving or escalating operational issues.",
   },
 ];
 
 // Personal product shown on the Experience page under "projects"
 export const productProjects = [
   {
+    role: "Founder & Full Stack Developer",
+    company: "PreMoss",
+    date: "Sep. 2025 to Present",
+    logo: "/images/premoss-icon.png",
+    href: "https://premoss.com",
+    description:
+      "Built and currently maintain a production headless ecommerce platform using Next.js 16, React 19, TypeScript, Shopify APIs, Upstash Redis, and Netlify, with custom storefront, checkout, customer account, subscription, analytics, fulfillment, and backend workflows. Includes Shopify Storefront, Admin, and Customer Account API integrations, OAuth and protected account routes, custom cart and subscription logic, HMAC-verified order webhooks, Meta Pixel and Conversions API, Redis-backed sessions and rate limiting, and production deploys on Netlify.",
+  },
+  {
     role: "Founder & Software Engineer",
     company: "CramyAI",
-    date: "Feb. 2026 – May 2026",
+    date: "Feb. 2026 to May 2026",
     logo: "/images/cramyai.png",
     description:
-      "Built and launched an AI study-prep app with Python/PostgreSQL backends, REST APIs, auth, and web/mobile clients (Next.js, React Native, SwiftUI, Supabase).",
+      "Built and launched a study application across web and mobile using Next.js, React Native, TypeScript, Python, PostgreSQL, Supabase, authentication, REST APIs, and production release workflows, reaching more than 50 active users and shipping to the Apple App Store.",
   },
 ];
 
@@ -49,9 +58,9 @@ export const education = [
 
 export const certifications = [
   {
-    role: "Google Cybersecurity Certificate",
+    role: "Google Cybersecurity Professional Certificate",
     company: "Coursera",
-    date: "2024",
+    date: "Jul. 2024",
     href: "https://coursera.org/share/e4a7a989f3af4de30c261fea455edd3b",
   },
 ];

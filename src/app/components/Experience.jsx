@@ -27,7 +27,10 @@ const Entry = ({ role, company, date, description, href, logo }) => (
           rel="noopener noreferrer"
           className="font-semibold text-white hover:underline"
         >
-          {role} @ {company}
+          {role}
+          {company && (
+            <span className="text-hacker-muted font-normal"> @ {company}</span>
+          )}
         </a>
       ) : (
         <p className="font-semibold text-white">
