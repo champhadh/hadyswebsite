@@ -17,9 +17,24 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://champhadh.com"),
   title: "Hady Wehbe | Software Engineer",
   description:
-    "Portfolio of Hady Wehbe — software engineer focused on full-stack development, backend systems, AI automation, RAG workflows, and cybersecurity. CS graduate from Wilfrid Laurier University, Ontario, Canada.",
+    "Hady Wehbe is a full stack software engineer who shipped an AI study app to the App Store and runs a production ecommerce platform. Honours B.Sc. Computer Science, Wilfrid Laurier University (Jun. 2026). Open to startup roles.",
+  openGraph: {
+    title: "Hady Wehbe | Software Engineer",
+    description:
+      "Full stack engineer. Shipped CramyAI to the App Store (50+ active users) and runs PreMoss, a production ecommerce platform.",
+    url: "https://champhadh.com",
+    siteName: "Hady Wehbe",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Hady Wehbe | Software Engineer",
+    description:
+      "Full stack engineer. Shipped CramyAI to the App Store and runs PreMoss, a production ecommerce platform.",
+  },
 };
 
 export default function RootLayout({ children }) {

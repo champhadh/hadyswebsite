@@ -30,8 +30,7 @@ const HeroSection = () => {
       </h1>
 
       <p className="text-hacker-text leading-relaxed mb-4">
-        I&apos;m a software engineer focused on full-stack development, backend
-        systems,{" "}
+        I build and ship full stack products. My{" "}
         <button
           type="button"
           onClick={launchRobot}
@@ -39,24 +38,34 @@ const HeroSection = () => {
         >
           AI
         </button>{" "}
-        automation, RAG workflows, and cybersecurity. Computer Science graduate
-        from Wilfrid Laurier University (June 2026), based in Ontario, Canada.
+        study app is live on the App Store with 50+ active users, and I run a
+        production ecommerce platform with real sales. Computer Science
+        graduate from Wilfrid Laurier University (Jun. 2026).
       </p>
 
       {robotOn && (
         <RobotBuddy key={robotKey} onClose={() => setRobotOn(false)} />
       )}
 
-      <p className="text-hacker-muted text-sm font-mono">
-        Software Engineer ·{" "}
+      <p className="text-hacker-muted text-sm font-mono mb-5">
+        Software Engineer · open to startup roles
+      </p>
+
+      <div className="flex flex-wrap gap-3 font-mono text-sm">
         <Link
           href="/images/Hady_Wehbe_Resume.pdf"
           target="_blank"
-          className="text-white hover:underline"
+          className="rounded-md bg-white px-4 py-2 font-medium text-black hover:bg-white/85 transition-colors"
         >
           resume
         </Link>
-      </p>
+        <Link
+          href="mailto:hadywehbi@gmail.com"
+          className="rounded-md border border-white/30 px-4 py-2 text-white hover:border-white/60 transition-colors"
+        >
+          email me
+        </Link>
+      </div>
     </section>
   );
 };

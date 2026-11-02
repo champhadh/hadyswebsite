@@ -3,13 +3,13 @@ import Link from "next/link";
 
 const links = [
   { title: "github", href: "https://github.com/champhadh" },
-  { title: "linkedin", href: "https://www.linkedin.com/" },
-  { title: "email", href: "mailto:hadywehbe98@gmail.com" },
+  { title: "linkedin", href: "https://www.linkedin.com/in/hady-wehbe-bab11b197" },
+  { title: "email", href: "mailto:hadywehbi@gmail.com" },
 ];
 
 const Footer = () => {
   return (
-    <footer className="mt-8">
+    <footer className="mt-16">
       <div className="flex flex-wrap gap-5 mb-4 font-mono text-sm">
         {links.map((link) => (
           <Link

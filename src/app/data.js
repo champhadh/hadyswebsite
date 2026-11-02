@@ -7,15 +7,15 @@ export const experience = [
     date: "Aug. 2026 to Aug. 2026 · Remote, Canada",
     logo: "/images/clipstar-icon.png",
     description:
-      "Worked on a live Next.js, TypeScript, Supabase, and PostgreSQL creator marketplace across frontend, backend, authentication, integrations, production reliability, and internal product workflows. Implemented Google OAuth and creator account flows, TikTok and multi-platform verification, and production work that improved anonymous pages by up to 63 percent and authenticated dashboards by 20 percent.",
+      "Cut response times by up to 63% by tracing redundant authorization checks and tightening Supabase queries. Investigated inconsistent API responses and verification failures using logs, request traces, and database records, then tested fixes and recorded reproducible findings for developer handoffs.",
   },
   {
     role: "Software Developer",
-    company: "ZARTEK Global Network",
+    company: "Zartek Global Network",
     date: "Sep. 2024 to Aug. 2025 · Toronto, ON",
     logo: "/images/company.png",
     description:
-      "Translated cybersecurity, compliance, and business requirements into Python services, REST APIs, database integrations, validation workflows, logging, retries, access controls, and failure handling for internal technology systems.",
+      "Reduced manual security log review by 40% with Python scripts that cleaned records and surfaced patterns. Analyzed system events to separate anomalous activity from routine noise, used Python, REST APIs, and SQL to reconcile data between internal systems, and documented investigation steps so teammates could reproduce issues and confirm fixes.",
   },
   {
     role: "Resident Services Representative",
@@ -23,7 +23,7 @@ export const experience = [
     date: "Aug. 2023 to Mar. 2024 · Waterloo, ON",
     logo: "/images/canadian-student-living.webp",
     description:
-      "Served as a primary resident contact at a 500 plus unit student housing property, handling resident requests, maintaining accurate records, coordinating with staff and vendors, and resolving or escalating operational issues.",
+      "Resolved 20+ daily service requests at a 500+ unit property by verifying records and coordinating responses. Maintained 15+ active weekly cases in Entrata and summarized operational data in Excel and Power BI for staff without technical jargon.",
   },
 ];
 
@@ -36,23 +36,24 @@ export const productProjects = [
     logo: "/images/premoss-icon.png",
     href: "https://premoss.com",
     description:
-      "Built and currently maintain a production headless ecommerce platform using Next.js 16, React 19, TypeScript, Shopify APIs, Upstash Redis, and Netlify, with custom storefront, checkout, customer account, subscription, analytics, fulfillment, and backend workflows. Includes Shopify Storefront, Admin, and Customer Account API integrations, OAuth and protected account routes, custom cart and subscription logic, HMAC-verified order webhooks, Meta Pixel and Conversions API, Redis-backed sessions and rate limiting, and production deploys on Netlify.",
+      "Built and run a headless ecommerce platform with custom checkout and subscriptions, generating sales. Integrated Shopify Storefront, Admin, and Customer Account APIs with OAuth and custom cart logic, secured orders with HMAC-verified webhooks, used Upstash Redis for sessions and rate limiting on Netlify, and added Meta Pixel and Conversions API tracking.",
   },
   {
     role: "Founder & Software Engineer",
     company: "CramyAI",
-    date: "Feb. 2026 to May 2026",
+    date: "Feb. 2026 to Present",
     logo: "/images/cramyai.png",
+    href: "https://cramyai.com",
     description:
-      "Built and launched a study application across web and mobile using Next.js, React Native, TypeScript, Python, PostgreSQL, Supabase, authentication, REST APIs, and production release workflows, reaching more than 50 active users and shipping to the Apple App Store.",
+      "Built an AI study app for web and mobile as sole engineer, shipped to the Apple App Store with 50+ active users. Generated 100+ study materials via the OpenAI API, stored in Supabase PostgreSQL with authentication, and set up production release workflows for web deploys and App Store builds.",
   },
 ];
 
 export const education = [
   {
-    role: "B.Sc. Computer Science",
+    role: "Honours B.Sc. Computer Science",
     company: "Wilfrid Laurier University — Waterloo, ON",
-    date: "Graduated June 2026",
+    date: "Jun. 2026",
     logo: "/images/Laurier_univ_ca_seal.png",
   },
 ];
@@ -62,54 +63,45 @@ export const certifications = [
     role: "Google Cybersecurity Professional Certificate",
     company: "Coursera",
     date: "Jul. 2024",
-    href: "https://coursera.org/share/e4a7a989f3af4de30c261fea455edd3b",
+    href: "https://www.coursera.org/account/accomplishments/professional-cert/8GY7JHH4VJHH",
   },
 ];
 
 export const projects = [
   {
     title: "CramyAI",
-    category: "Full-Stack · AI Product",
+    category: "Full-Stack · AI Product · Feb. 2026 to Present",
     description:
-      "AI study-preparation app with Python/PostgreSQL backend, REST APIs, authentication, role-based access, and web/mobile clients — launched with real users.",
-    tech: "Python · Next.js · React Native · SwiftUI · PostgreSQL · Supabase · Docker",
+      "AI study app for web and mobile, shipped to the Apple App Store with 50+ active users. Generated 100+ study materials via the OpenAI API, stored in Supabase PostgreSQL with authentication.",
+    tech: "Next.js · React Native · TypeScript · Python · PostgreSQL · Supabase · OpenAI API",
     gitUrl: "",
+    previewUrl: "https://cramyai.com",
+  },
+  {
+    title: "PreMoss",
+    category: "Full-Stack · Ecommerce · Sep. 2025 to Present",
+    description:
+      "Headless ecommerce platform with custom checkout and subscriptions. Shopify Storefront, Admin, and Customer Account APIs, HMAC-verified webhooks, Upstash Redis sessions and rate limiting on Netlify.",
+    tech: "Next.js 16 · React 19 · TypeScript · Shopify APIs · Upstash Redis · Netlify",
+    gitUrl: "",
+    previewUrl: "https://premoss.com",
+  },
+  {
+    title: "ClinicalInterviewIR",
+    category: "Full-Stack · Information Retrieval · Feb. 2026 to Apr. 2026",
+    description:
+      "Team project: clinical interview retrieval system on FastAPI, n8n, Supabase, and a LiveKit frontend. Integrated Groq and Hugging Face models with ffmpeg audio processing, containerized with Docker Compose.",
+    tech: "Python · FastAPI · n8n · Docker · Supabase · Groq · LiveKit",
+    gitUrl: "https://github.com/lduncan1712/ClinicalInterviewIR",
     previewUrl: "",
   },
   {
-    title: "Pathfinder",
-    category: "Graph Algorithms",
+    title: "Credit Card Fraud Detection API",
+    category: "Machine Learning · Dec. 2024 to Feb. 2025",
     description:
-      "An interactive pathfinding visualizer for BFS, DFS, Dijkstra's, and A* — place walls, set start/end nodes, and watch the algorithms run step by step.",
-    tech: "Next.js · TypeScript · Tailwind",
-    gitUrl: "https://github.com/champhadh/pathfinder",
-    previewUrl: "",
-  },
-  {
-    title: "Credit Card Fraud Detection",
-    category: "Machine Learning",
-    description:
-      "A fraud detection API that returns a fraud probability and prediction for credit card transactions, served from a trained ML model via FastAPI and Docker.",
-    tech: "Python · Scikit-learn · FastAPI · Docker",
+      "Containerized FastAPI service that scores card transactions with a scikit-learn model at 0.95 ROC AUC.",
+    tech: "Python · FastAPI · scikit-learn · Pandas · Docker",
     gitUrl: "https://github.com/champhadh/credit_card_fraud_detection",
-    previewUrl: "",
-  },
-  {
-    title: "JunoC",
-    category: "Compilers",
-    description:
-      "A Java 1.3 to machine code compiler written in Java and C++, covering lexing, parsing, and code generation down to assembly.",
-    tech: "Java · C++ · Assembly",
-    gitUrl: "https://github.com/champhadh/JunoC",
-    previewUrl: "",
-  },
-  {
-    title: "Bone Fracture Detection (X-Ray)",
-    category: "Computer Vision",
-    description:
-      "A deep learning model that detects bone fractures from X-ray images, trained to classify and localize fractures to assist medical diagnosis.",
-    tech: "Jupyter Notebook · Python",
-    gitUrl: "https://github.com/wlu-labs/course-project-group-18",
     previewUrl: "",
   },
 ];
@@ -117,4 +109,39 @@ export const projects = [
 export const posts = [
   // Add posts here, e.g.:
   // { date: "June 2026", title: "Building my portfolio with Next.js", href: "/" },
+];
+
+// Shown on the home page. Keep to 3 so the section stays scannable.
+export const featured = [
+  {
+    title: "CramyAI",
+    metric: "Live on the App Store, 50+ active users",
+    description:
+      "AI study app for web and mobile. I am the sole engineer across Next.js, React Native, Supabase, and the release pipeline.",
+    tech: "Next.js · React Native · TypeScript · Supabase · OpenAI API",
+    logo: "/images/cramyai.png",
+    links: [{ label: "cramyai.com", href: "https://cramyai.com" }],
+  },
+  {
+    title: "PreMoss",
+    metric: "Production ecommerce platform with real sales",
+    description:
+      "Headless Shopify storefront with custom checkout and subscriptions, HMAC verified webhooks, and Redis rate limiting.",
+    tech: "Next.js 16 · React 19 · TypeScript · Shopify APIs · Upstash Redis",
+    logo: "/images/premoss-icon.png",
+    links: [{ label: "premoss.com", href: "https://premoss.com" }],
+  },
+  {
+    title: "ClinicalInterviewIR",
+    metric: "Team project, retrieval over clinical interviews",
+    description:
+      "FastAPI backend with an n8n workflow, Supabase storage, Groq and Hugging Face models, and a LiveKit frontend.",
+    tech: "Python · FastAPI · n8n · Docker · Supabase · LiveKit",
+    links: [
+      {
+        label: "github",
+        href: "https://github.com/lduncan1712/ClinicalInterviewIR",
+      },
+    ],
+  },
 ];

@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import React from "react";
+import { posts } from "../data";
 
 const navLinks = [
   { title: "home", path: "/" },
@@ -12,7 +13,9 @@ const navLinks = [
 const Navbar = ({ active = "home" }) => {
   return (
     <nav className="flex flex-wrap justify-center gap-2 mb-16 font-mono text-sm">
-      {navLinks.map((link) => (
+      {navLinks
+        .filter((link) => link.title !== "blog" || posts.length > 0)
+        .map((link) => (
         <Link
           key={link.title}
           href={link.path}
