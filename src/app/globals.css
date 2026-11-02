@@ -3,6 +3,7 @@
 @tailwind utilities;
 
 :root {
+  --font-inter: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --hacker-green: #00ff88;
   --hacker-bg: #050505;
 }
@@ -11,9 +12,15 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Black lives on <html> so the fixed character background (z-index -10) can
+   paint above it. A body background would cover it. */
+html {
+  background-color: #000;
+}
+
 body {
   color: #e5e7eb;
-  background-color: var(--hacker-bg);
+  background-color: transparent;
   overflow-x: hidden;
 }
 
@@ -61,4 +68,51 @@ body {
   animation-name: fall;
   animation-timing-function: linear;
   animation-fill-mode: forwards;
+}
+
+@keyframes bg-drift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(-6%, 4%, 0) scale(1.12); }
+}
+.bg-drift {
+  animation: bg-drift 26s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bg-drift { animation: none; }
+}
+
+/* Let the shared character background show through every page. */
+main.bg-hacker-bg {
+  background-color: transparent;
+}
+
+/* Smooth page changes: cross-fade the page, slide the active nav pill. */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.35s;
+  animation-timing-function: ease;
+}
+::view-transition-group(nav-pill) {
+  animation-duration: 0.4s;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+::view-transition-old(site-bg),
+::view-transition-new(site-bg) {
+  animation: none;
+}
+
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.page-in {
+  animation: page-in 0.35s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  .page-in { animation: none; }
 }

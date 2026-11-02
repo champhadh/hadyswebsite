@@ -20,7 +20,7 @@ export const metadata = {
   metadataBase: new URL("https://champhadh.com"),
   title: "Hady Wehbe | Software Engineer",
   description:
-    "Hady Wehbe is a full stack software engineer who shipped an AI study app to the App Store and runs a production ecommerce platform. Honours B.Sc. Computer Science, Wilfrid Laurier University (Jun. 2026). Open to startup roles.",
+    "Hady Wehbe is a full stack software engineer who shipped an AI study app to the App Store and runs a production ecommerce platform. Honours B.Sc. Computer Science, Wilfrid Laurier University (Jun. 2026). Open to new roles.",
   openGraph: {
     title: "Hady Wehbe | Software Engineer",
     description:
@@ -37,9 +37,14 @@ export const metadata = {
   },
 };
 
+export const viewport = {
+  themeColor: "#000000",
+  colorScheme: "dark",
+};
+
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en" className="dark" style={{ backgroundColor: "#000", colorScheme: "dark" }}>
       <body
         className={`${inter.variable} ${jetbrains.variable} ${spaceGrotesk.variable} font-sans antialiased`}
       >

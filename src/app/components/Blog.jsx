@@ -14,7 +14,7 @@ const Blog = () => {
 
       {posts.length === 0 ? (
         <p className="font-mono text-sm text-hacker-muted">
-          No posts yet — coming soon.
+          No posts yet. Coming soon.
         </p>
       ) : (
         <div>

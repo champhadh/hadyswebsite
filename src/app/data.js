@@ -7,7 +7,7 @@ export const experience = [
     date: "Aug. 2026 to Aug. 2026 · Remote, Canada",
     logo: "/images/clipstar-icon.png",
     description:
-      "Cut response times by up to 63% by tracing redundant authorization checks and tightening Supabase queries. Investigated inconsistent API responses and verification failures using logs, request traces, and database records, then tested fixes and recorded reproducible findings for developer handoffs.",
+      "Redesigned the entire platform UI/UX top to bottom, from the public site and brand system to the creator workspace, admin dashboard, and settings, for a platform that has tracked 28M+ views across 2,300+ clips from 88 creators. Built an automated payout system with PayPal (OAuth account linking) and USDC on Polygon through a crypto payments API. Integrated the Instagram, TikTok, and YouTube APIs to collect clip metrics for live view counts and earnings estimates. Built the notification system and automated email reminders. Cut response times by up to 63% by tracing redundant authorization checks and tightening Supabase queries.",
   },
   {
     role: "Software Developer",
@@ -45,14 +45,14 @@ export const productProjects = [
     logo: "/images/cramyai.png",
     href: "https://cramyai.com",
     description:
-      "Built an AI study app for web and mobile as sole engineer, shipped to the Apple App Store with 50+ active users. Generated 100+ study materials via the OpenAI API, stored in Supabase PostgreSQL with authentication, and set up production release workflows for web deploys and App Store builds.",
+      "Built an AI study app for web and mobile as sole engineer and shipped it to the Apple App Store, reaching 50+ active users. Generated 100+ study materials via the OpenAI API, stored in Supabase PostgreSQL with authentication. Currently rebuilding it with a new version in progress.",
   },
 ];
 
 export const education = [
   {
     role: "Honours B.Sc. Computer Science",
-    company: "Wilfrid Laurier University — Waterloo, ON",
+    company: "Wilfrid Laurier University, Waterloo, ON",
     date: "Jun. 2026",
     logo: "/images/Laurier_univ_ca_seal.png",
   },
@@ -72,7 +72,7 @@ export const projects = [
     title: "CramyAI",
     category: "Full-Stack · AI Product · Feb. 2026 to Present",
     description:
-      "AI study app for web and mobile, shipped to the Apple App Store with 50+ active users. Generated 100+ study materials via the OpenAI API, stored in Supabase PostgreSQL with authentication.",
+      "AI study app for web and mobile. Shipped to the Apple App Store and reached 50+ active users. Generated 100+ study materials via the OpenAI API, stored in Supabase PostgreSQL with authentication. Now being rebuilt.",
     tech: "Next.js · React Native · TypeScript · Python · PostgreSQL · Supabase · OpenAI API",
     gitUrl: "",
     previewUrl: "https://cramyai.com",
@@ -96,6 +96,15 @@ export const projects = [
     previewUrl: "",
   },
   {
+    title: "Bone Fracture Detection",
+    category: "Machine Learning · Jan. 2025 to Apr. 2025",
+    description:
+      "Team project: a convolutional neural network built in PyTorch that classifies medical images to detect bone fractures.",
+    tech: "Python · PyTorch · CNN · Medical image classification",
+    gitUrl: "https://github.com/wlu-labs/course-project-group-18/blob/master/reports/README.md",
+    previewUrl: "",
+  },
+  {
     title: "Credit Card Fraud Detection API",
     category: "Machine Learning · Dec. 2024 to Feb. 2025",
     description:
@@ -115,9 +124,9 @@ export const posts = [
 export const featured = [
   {
     title: "CramyAI",
-    metric: "Live on the App Store, 50+ active users",
+    metric: "Shipped to the App Store, 50+ users. Rebuilding now.",
     description:
-      "AI study app for web and mobile. I am the sole engineer across Next.js, React Native, Supabase, and the release pipeline.",
+      "AI study app for web and mobile. Sole engineer across Next.js, React Native, Supabase, and the release pipeline.",
     tech: "Next.js · React Native · TypeScript · Supabase · OpenAI API",
     logo: "/images/cramyai.png",
     links: [{ label: "cramyai.com", href: "https://cramyai.com" }],
@@ -126,7 +135,7 @@ export const featured = [
     title: "PreMoss",
     metric: "Production ecommerce platform with real sales",
     description:
-      "Headless Shopify storefront with custom checkout and subscriptions, HMAC verified webhooks, and Redis rate limiting.",
+      "Headless Shopify storefront with custom checkout, subscriptions, HMAC verified webhooks, and Redis rate limiting.",
     tech: "Next.js 16 · React 19 · TypeScript · Shopify APIs · Upstash Redis",
     logo: "/images/premoss-icon.png",
     links: [{ label: "premoss.com", href: "https://premoss.com" }],

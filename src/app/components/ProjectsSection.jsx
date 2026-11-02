@@ -23,7 +23,7 @@ const ProjectsSection = ({ heading = true }) => {
         <>
           <h1 className="text-2xl font-semibold text-white mb-4">Projects</h1>
           <p className="text-hacker-text leading-relaxed mb-10">
-            A selection of things I&apos;ve built — from web apps to machine
+            A selection of things I&apos;ve built, from web apps to machine
             learning. Each one taught me something new.
           </p>
         </>

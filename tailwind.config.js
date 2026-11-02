@@ -38,6 +38,7 @@ module.exports = {
         },
       },
       fontFamily: {
+        sans: ["var(--font-inter)", "ui-sans-serif", "system-ui", "sans-serif"],
         mono: ["var(--font-jetbrains)", "monospace"],
         display: ["var(--font-space-grotesk)", "sans-serif"],
       },

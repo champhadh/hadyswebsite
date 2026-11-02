@@ -12,13 +12,14 @@ const navLinks = [
 
 const Navbar = ({ active = "home" }) => {
   return (
-    <nav className="flex flex-wrap justify-center gap-2 mb-16 font-mono text-sm">
+    <nav className="flex flex-wrap justify-center gap-2 mb-16 text-sm">
       {navLinks
         .filter((link) => link.title !== "blog" || posts.length > 0)
         .map((link) => (
         <Link
           key={link.title}
           href={link.path}
+          style={active === link.title ? { viewTransitionName: "nav-pill" } : undefined}
           className={`px-3 py-1.5 rounded transition-colors ${
             active === link.title
               ? "border border-white/40 text-white"

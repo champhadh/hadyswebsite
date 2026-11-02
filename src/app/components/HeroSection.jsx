@@ -48,7 +48,7 @@ const HeroSection = () => {
       )}
 
       <p className="text-hacker-muted text-sm font-mono mb-5">
-        Software Engineer · open to startup roles
+        Software Engineer · open to new roles
       </p>
 
       <div className="flex flex-wrap gap-3 font-mono text-sm">
